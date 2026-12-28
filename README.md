@@ -75,3 +75,18 @@ In `classThreePractice.js`, parallel async handling and sequential flows are pra
    git clone [https://github.com/siddharth2580/advanced-js-react-practice.git](https://github.com/siddharth2580/advanced-js-react-practice.git)
    cd advanced-js-react-practice
    ```
+   Run a JavaScript practice file using Node.js:
+
+Bash
+node classOnePractice.js
+node class2practice.js
+node classThreePractice.js
+Tech Stack
+Languages: JavaScript (ES6+), JSX
+
+Libraries/Frameworks: React (upcoming classes)
+
+Runtime & Version Control: Node.js, Git, GitHub
+
+Author
+Siddharth
