@@ -1,6 +1,6 @@
 <div align="center">
 
-# Advanced JavaScript & React Practice
+# Advanced JavaScript
 
 A structured, hands-on repository documenting JavaScript internals, custom polyfills, asynchronous concurrency patterns, and ES Module scope isolation.
 
