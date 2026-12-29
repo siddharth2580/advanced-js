@@ -49,8 +49,8 @@ Class 2   class2practice.js    Callbacks, Higher-Order Functions, Call Stack, St
                                Event Loop, Microtask vs Callback Queue, Callback Hell, Promises (
                                .then, .catch, .finally)
                                
-Class 3   class4practice.js     Static vs prototype Promise methods, concurrency (all, allSettled          ✅ Completed
-                                , any, race), browser compatibility & polyfills, async/await, try/
+Class 3   class4practice.js     Static vs prototype Promise methods, concurrency (all, allSettled,         ✅ Completed
+                                any, race), browser compatibility & polyfills, async/await, try/
                                 catch, sequential await loops, tag filtering
                                 
 Class 4   class4-esm-lab/       Classic scripts vs window/script scope, IIFE limitations, ES Modules (     ✅ Completed
