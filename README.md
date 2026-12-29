@@ -23,19 +23,6 @@ This repository tracks my progression from JavaScript internals to modern React 
 | **Class 3** | [`class3practice.js`](./class3practice.js) | Promise static vs prototype methods, Concurrency (`all`, `allSettled`, `any`, `race`), Browser compatibility & polyfills, `async`/`await`, `try/catch`, Sequential `await` loops, Saved Reels filter | Completed |
 | **Class 4** | [`class4-esm-lab/`](./class4-esm-lab/)     | Classic Scripts vs Window/Script Scope, IIFE limitations, ES Modules (`type="module"`), Named/Default/Alias/`* as` imports & exports, React intro, Virtual DOM, Vite React setup                     | Completed |
 
-### Part 2: React (Classes 5–12)
-
-| Class        | File / Project | Core Topics Covered | Status  |
-| :----------- | :------------- | :------------------ | :------ |
-| **Class 5**  | _TBD_          | _Upcoming_          | Pending |
-| **Class 6**  | _TBD_          | _Upcoming_          | Pending |
-| **Class 7**  | _TBD_          | _Upcoming_          | Pending |
-| **Class 8**  | _TBD_          | _Upcoming_          | Pending |
-| **Class 9**  | _TBD_          | _Upcoming_          | Pending |
-| **Class 10** | _TBD_          | _Upcoming_          | Pending |
-| **Class 11** | _TBD_          | _Upcoming_          | Pending |
-| **Class 12** | _TBD_          | _Upcoming_          | Pending |
-
 ---
 
 ## Featured Practice Labs
