@@ -46,7 +46,7 @@ Class 1   class1practice.js    Array.prototype, this binding, guard checks, cust
                                myIncludes, myForEach, myMap, myFilter, myReduce), Babel overview
                                
 Class 2   class2practice.js    Callbacks, Higher-Order Functions, Call Stack, Stack vs Heap memory,        ✅ Completed
-                               Event Loop, Microtask vs Callback Queue, Callback Hell, Promises (
+                               Event Loop, Microtask vs Callback Queue, Callback Hell, Promises(
                                .then, .catch, .finally)
                                
 Class 3   class4practice.js     Static vs prototype Promise methods, concurrency (all, allSettled,         ✅ Completed
