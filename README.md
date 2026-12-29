@@ -1,14 +1,14 @@
 # Advanced JavaScript & React Practice
 
-A structured collection of hands-on practice files, custom polyfills, core JavaScript concepts, and real-world React mini-projects built throughout a 12-class module (4 JavaScript classes + 8 React classes).
+A structured collection of hands-on practice files, custom polyfills, core JavaScript concepts, and React mini-projects built throughout a 12-class module (4 JavaScript classes + 8 React classes).
 
 ## Repository Overview
 
-This repository serves as a living log of my progression from JavaScript internals to modern React development. Every class focuses on building practical, real-world logic from scratch rather than just reading theory.
+This repository tracks my progression from JavaScript internals to modern React development using incremental, project-based coding.
 
 - **Module Scope:** 12 Classes (4 Advanced JavaScript, 8 React)
 - **Approach:** Incremental, project-based coding
-- **Tools:** VS Code, Node.js, Git & GitHub, Babel (conceptual/transpilation context)
+- **Tools:** VS Code, Live Server, Node.js, Vite, Git & GitHub
 
 ---
 
@@ -16,12 +16,12 @@ This repository serves as a living log of my progression from JavaScript interna
 
 ### Part 1: Advanced JavaScript (Classes 1–4)
 
-| Class       | File / Project                                     | Core Topics Covered                                                                                                                                                                                  | Status    |
-| :---------- | :------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------- |
-| **Class 1** | [`classOnePractice.js`](./classOnePractice.js)     | `Array.prototype`, `this` keyword, Guard checks, Custom Polyfills (`myIncludes`, `myForEach`, `myMap`, `myFilter`, `myReduce`), Babel overview                                                       | Completed |
-| **Class 2** | [`class2practice.js`](./class2practice.js)         | Callbacks, Higher-Order Functions, Call Stack, Stack vs Heap memory, Event Loop, Microtask vs Callback Queue, Callback Hell, Promises (`.then()`, `.catch()`, `.finally()`)                          | Completed |
-| **Class 3** | [`classThreePractice.js`](./classThreePractice.js) | Promise static vs prototype methods, Concurrency (`all`, `allSettled`, `any`, `race`), Browser compatibility & polyfills, `async`/`await`, `try/catch`, Sequential `await` loops, Saved Reels filter | Completed |
-| **Class 4** | `classFourPractice.js`                             | _Upcoming_                                                                                                                                                                                           | Pending   |
+| Class       | File / Folder                              | Core Topics Covered                                                                                                                                                                                  | Status    |
+| :---------- | :----------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------- |
+| **Class 1** | [`class1practice.js`](./class1practice.js) | `Array.prototype`, `this` keyword, Guard checks, Custom Polyfills (`myIncludes`, `myForEach`, `myMap`, `myFilter`, `myReduce`), Babel overview                                                       | Completed |
+| **Class 2** | [`class2practice.js`](./class2practice.js) | Callbacks, Higher-Order Functions, Call Stack, Stack vs Heap, Event Loop, Microtask vs Callback Queue, Callback Hell, Promises (`.then()`, `.catch()`, `.finally()`)                                 | Completed |
+| **Class 3** | [`class3practice.js`](./class3practice.js) | Promise static vs prototype methods, Concurrency (`all`, `allSettled`, `any`, `race`), Browser compatibility & polyfills, `async`/`await`, `try/catch`, Sequential `await` loops, Saved Reels filter | Completed |
+| **Class 4** | [`class4-esm-lab/`](./class4-esm-lab/)     | Classic Scripts vs Window/Script Scope, IIFE limitations, ES Modules (`type="module"`), Named/Default/Alias/`* as` imports & exports, React intro, Virtual DOM, Vite React setup                     | Completed |
 
 ### Part 2: React (Classes 5–12)
 
@@ -38,33 +38,21 @@ This repository serves as a living log of my progression from JavaScript interna
 
 ---
 
-## Featured Mini-Projects
+## Featured Practice Labs
 
-### Class 1: Instagram Saved Reels — Custom Array Polyfills
+### Class 1–3: JavaScript Internals & Async Patterns
 
-In `classOnePractice.js`, custom polyfills are attached safely to `Array.prototype` and tested against a simulated Instagram `savedReels` dataset:
+- **`class1practice.js`:** Custom array polyfills tested on simulated Instagram `savedReels` data.
+- **`class2practice.js`:** Callbacks, HOFs, Event Loop queues, and Promise chaining.
+- **`class3practice.js`:** `Promise.*` concurrency, sequential `for` + `await` with `try/catch`, and async reels filtering.
 
-- **`myIncludes`**: Checks whether a specific tag exists within a reel's tags array (`true` / `false`).
-- **`myForEach`**: Iterates through saved reels to perform side effects (logging/notifications) without returning a new array.
-- **`myMap`**: Transforms raw reel data into formatted UI feed card objects.
-- **`myFilter`**: Filters reels matching specific tags (e.g., reels containing `"js"`).
-- **`myReduce`**: Aggregates data across all saved reels using an accumulator and initial value (e.g., total tag count).
+### Class 4: ES Modules Lab (`class4-esm-lab/`)
 
-### Class 2: Instagram Feed Loader — Callbacks, Event Loop & Promises
+A two-file ESM isolation lab tested with Live Server and DevTools:
 
-In `class2practice.js`, execution order and async flows are practiced using a simulated feed loader:
-
-- **Callbacks & HOFs**: Formatting reel cards via higher-order functions.
-- **Event Loop Queues**: Comparing synchronous execution, Microtask Queue (Promises), and Callback Queue (`setTimeout`).
-- **Promise Chaining**: Handling dependent async steps (`fetchUser` -> `fetchSavedReels`) with `.then()`, `.catch()`, and `.finally()`.
-
-### Class 3: Concurrency & Filtered Reels — `Promise.*` & `async`/`await`
-
-In `classThreePractice.js`, parallel async handling and sequential flows are practiced:
-
-- **Promise Concurrency**: Comparing `Promise.all`, `Promise.allSettled`, `Promise.any`, and `Promise.race`.
-- **Sequential `async`/`await`**: Running per-user requests in order inside a `for` loop with `try/catch`.
-- **Async Reels Filter**: Loading simulated saved reels and filtering by tag (`"js"`).
+- **`classic.js`:** Demonstrates global `window` scope leakage with classic `<script>`.
+- **`a.js` & `b.js`:** Demonstrates isolated module scope with named exports, default export, aliasing (`x as importedX`), and namespace import (`import * as aModule`).
+- **`index.html`:** Loads both scripts to compare global vs module scope behavior in the browser console.
 
 ---
 
@@ -74,19 +62,25 @@ In `classThreePractice.js`, parallel async handling and sequential flows are pra
    ```bash
    git clone [https://github.com/siddharth2580/advanced-js-react-practice.git](https://github.com/siddharth2580/advanced-js-react-practice.git)
    cd advanced-js-react-practice
+   Run JavaScript practice files with Node.js:
    ```
-   Run a JavaScript practice file using Node.js:
 
 Bash
-node classOnePractice.js
+node class1practice.js
 node class2practice.js
-node classThreePractice.js
+node class3practice.js
+Run the Class 4 ESM Lab:
+
+Open class4-esm-lab/index.html using VS Code Live Server (or any local static server).
+
+Open DevTools (F12 -> Console) to inspect outputs and window scope isolation.
+
 Tech Stack
-Languages: JavaScript (ES6+), JSX
+Languages: JavaScript (ES6+), HTML, JSX
 
-Libraries/Frameworks: React (upcoming classes)
+Tools & Runtime: Node.js, Vite, VS Code, Git, GitHub
 
-Runtime & Version Control: Node.js, Git, GitHub
+Upcoming: React (Classes 5–12)
 
 Author
 Siddharth
