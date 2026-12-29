@@ -1,62 +1,46 @@
+<div align="center">
+
 # Advanced JavaScript & React Practice
 
-A collection of hands-on practice files, custom polyfills, and core JavaScript labs completed so far in the module.
+A structured, hands-on repository documenting JavaScript internals, custom polyfills, asynchronous concurrency patterns, and ES Module scope isolation.
 
-## Repository Overview
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-Runtime-339933?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
+![Status](https://img.shields.io/badge/Classes_1--4-Completed-success?style=flat-square)
 
-* **Approach:** Incremental, project-based coding
-* **Tools:** VS Code, Live Server, Node.js, Git & GitHub
-
----
-
-## Completed Classes (Classes 1–4)
-
-| Class | File / Folder | Core Topics Covered | Status |
-| :--- | :--- | :--- | :--- |
-| **Class 1** | [`class1practice.js`](./class1practice.js) | `Array.prototype`, `this` keyword, Guard checks, Custom Polyfills (`myIncludes`, `myForEach`, `myMap`, `myFilter`, `myReduce`), Babel overview | Completed |
-| **Class 2** | [`class2practice.js`](./class2practice.js) | Callbacks, Higher-Order Functions, Call Stack, Stack vs Heap, Event Loop, Microtask vs Callback Queue, Callback Hell, Promises (`.then()`, `.catch()`, `.finally()`) | Completed |
-| **Class 3** | [`class3practice.js`](./class3practice.js) | Promise static vs prototype methods, Concurrency (`all`, `allSettled`, `any`, `race`), Browser compatibility & polyfills, `async`/`await`, `try/catch`, Sequential `await` loops, Saved Reels filter | Completed |
-| **Class 4** | [`class4-esm-lab/`](./class4-esm-lab/) | Classic Scripts vs Window/Script Scope, IIFE limitations, ES Modules (`type="module"`), Named/Default/Alias/`* as` imports & exports | Completed |
+</div>
 
 ---
 
-## Completed Practice Labs
+## Table of Contents
 
-### Classes 1–3: JavaScript Internals & Async Patterns
-* **`class1practice.js`:** Custom array polyfills tested on simulated Instagram `savedReels` data.
-* **`class2practice.js`:** Callbacks, HOFs, Event Loop queues, and Promise chaining.
-* **`class3practice.js`:** `Promise.*` concurrency, sequential `for` + `await` with `try/catch`, and async reels filtering.
-
-### Class 4: ES Modules Lab (`class4-esm-lab/`)
-A two-file ESM isolation lab tested with Live Server and DevTools:
-* **`classic.js`:** Demonstrates global `window` scope leakage with classic `<script>`.
-* **`a.js` & `b.js`:** Demonstrates isolated module scope with named exports, default export, aliasing (`x as importedX`), and namespace import (`import * as aModule`).
-* **`index.html`:** Loads both scripts to compare global vs module scope behavior in the browser console.
+- [Repository Structure](#repository-structure)
+- [Completed Modules (Classes 1–4)](#completed-modules-classes-14)
+- [Lab Highlights](#lab-highlights)
+- [Quick Start](#quick-start)
+- [Tech Stack](#tech-stack)
+- [Author](#author)
 
 ---
 
-## Getting Started (Local Setup)
+## Repository Structure
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/siddharth2580/advanced-js-react-practice.git](https://github.com/siddharth2580/advanced-js-react-practice.git)
-   cd advanced-js-react-practice
-Run JavaScript practice files with Node.js:
+```text
+advanced-js-react-practice/
+├── class1practice.js       # Array prototype polyfills & Saved Reels mini-project
+├── class2practice.js       # Callbacks, HOFs, Event Loop & Promise chaining
+├── class3practice.js       # Promise concurrency, async/await & sequential loops
+├── class4-esm-lab/
+│   ├── index.html          # Browser harness comparing classic vs module scripts
+│   ├── classic.js          # Global/window scope leakage demonstration
+│   ├── a.js                # Named & default ES Module exports
+│   └── b.js                # Combined, aliased & namespace ES Module imports
+└── README.md
 
-Bash
-node class1practice.js
+Completed Modules (Classes 1–4)ClassDeliverableCore Concepts CoveredStatusClass 1class1practice.jsArray.prototype, this binding, guard checks, custom polyfills (myIncludes, myForEach, myMap, myFilter, myReduce), Babel overview✅ CompletedClass 2class2practice.jsCallbacks, Higher-Order Functions, Call Stack, Stack vs Heap memory, Event Loop, Microtask vs Callback Queue, Callback Hell, Promises (.then, .catch, .finally)✅ CompletedClass 3class3practice.jsStatic vs prototype Promise methods, concurrency (all, allSettled, any, race), browser compatibility & polyfills, async/await, try/catch, sequential await loops, tag filtering✅ CompletedClass 4class4-esm-lab/Classic scripts vs window/script scope, IIFE limitations, ES Modules (type="module"), strict/deferred execution, named/default/alias/* as imports & exports✅ CompletedLab Highlights1. Custom Array Polyfills — class1practice.jsImplements core array methods from scratch directly on Array.prototype and validates them against a simulated Instagram savedReels dataset:myIncludes — Tag membership check returning a boolean (true / false).myForEach — Side-effect iteration without returning a new array.myMap — Transforms raw reel objects into formatted card structures.myFilter — Filters reels by target tag criteria (e.g., "js").myReduce — Aggregates values across the dataset using an accumulator.2. Async Execution & Promises — class2practice.jsDemonstrates JavaScript's single-threaded async model using a simulated feed loader:Execution order comparison between synchronous code, the Microtask Queue (Promises), and the Callback Queue (setTimeout).Refactoring nested callbacks into maintainable Promise chains with .then(), .catch(), and .finally().3. Concurrency & Sequential Flows — class3practice.jsCompares parallel and ordered asynchronous patterns:Promise.all / allSettled / any / race — Handling fail-fast, full settlement summaries, first fulfillment, and first settled response.Sequential for + await — Processing user requests in strict order with per-step try/catch error handling.Async Reels Filter — Awaiting simulated data before filtering entries by tag.4. ES Module Isolation Lab — class4-esm-lab/A browser-verified scope lab contrasting classic scripts with native ES Modules:classic.js — Declares a top-level var that leaks onto window.a.js & b.js — Isolates variables inside module scope and shares them via named exports, a single default export, import aliasing (x as importedX), and namespace imports (import * as aModule).index.html — Loads both scripts so behavior can be inspected side-by-side in DevTools Console.Quick Start1. Clone the repositoryBashgit clone [https://github.com/siddharth2580/advanced-js-react-practice.git](https://github.com/siddharth2580/advanced-js-react-practice.git)
+cd advanced-js-react-practice
+2. Run Node.js practice files (Classes 1–3)Bashnode class1practice.js
 node class2practice.js
 node class3practice.js
-Run the Class 4 ESM Lab:
-
-Open class4-esm-lab/index.html using VS Code Live Server (or any local static server).
-
-Open DevTools (F12 -> Console) to inspect outputs and window scope isolation.
-
-Tech Stack
-Languages: JavaScript (ES6+), HTML
-
-Tools & Runtime: Node.js, VS Code, Live Server, Git, GitHub
-
-Author
-Siddharth
+3. Run the ES Modules lab (Class 4)ES Modules require a local HTTP server (do not open index.html via file://).Open class4-esm-lab/index.html with the VS Code Live Server extension (or run npx serve class4-esm-lab).Open browser DevTools (F12 → Console) to view output and verify window.leakedVar vs window.x (undefined).Tech StackCategoryTools & TechnologiesLanguagesJavaScript (ES6+), HTML5RuntimeNode.jsDev ToolsVS Code, Live Server, Chrome DevToolsVersion ControlGit, GitHubAuthorSiddharth
