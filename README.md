@@ -46,7 +46,7 @@ Class 1   class1practice.js    Array.prototype, this binding, guard checks, cust
                                myIncludes, myForEach, myMap, myFilter, myReduce), Babel overview
                                
 Class 2   class2practice.js    Callbacks, Higher-Order Functions, Call Stack, Stack vs Heap memory,        ✅ Completed
-                               Event Loop, Microtask vs Callback Queue, Callback Hell, Promises(
+                               Event Loop, Microtask vs Callback Queue, Callback Hell, Promises (
                                .then, .catch, .finally)
                                
 Class 3   class4practice.js     Static vs prototype Promise methods, concurrency (all, allSettled,         ✅ Completed
@@ -74,6 +74,7 @@ and validates them against a simulated Instagram savedReels dataset:
 
 5. myReduce — Aggregates values across the dataset using an accumulator.  
 
+---------------------------------------------------------------------------------------
 
 2. Async Execution & Promises — class2practice.js
 
@@ -84,6 +85,7 @@ and the Callback Queue (setTimeout).
 
 2. Refactoring nested callbacks into maintainable Promise chains with .then(), .catch(), and .finally().
 
+-------------------------------------------------------------------------------------------------------------
 
 3. Concurrency & Sequential Flows — class3practice.js
 
@@ -96,6 +98,7 @@ first fulfillment, and first settled response.
 
 3. Async Reels Filter — Awaiting simulated data before filtering entries by tag.
 
+----------------------------------------------------------------------------------------------------------------
 
 4. ES Module Isolation Lab — class4-esm-lab/
 
@@ -108,7 +111,7 @@ a single default export, import aliasing (x as importedX), and namespace imports
 
 3. index.html — Loads both scripts so behavior can be inspected side-by-side in DevTools Console.
 
-
+--------------------------------------------------------------------------------------------------------------------------
 
 Quick Start
 1. Clone the repository
@@ -122,6 +125,7 @@ node class1practice.js
 node class2practice.js
 node class3practice.js
 
+------------------------------------------------------------------------------------------------------------------
 
 3. Run the ES Modules lab (Class 4)
 
@@ -130,6 +134,8 @@ ES Modules require a local HTTP server (do not open index.html via file://).
 1. Open class4-esm-lab/index.html with the VS Code Live Server extension (or run npx serve class4-esm-lab).
 
 2. Open browser DevTools (F12 → Console) to view output and verify window.leakedVar vs window.x (undefined).
+
+---------------------------------------------------------------------------------------------------------------------
 
 Tech Stack
 
@@ -142,6 +148,8 @@ Runtime              Node.js
 Dev Tools            VS Code, Live Server, Chrome DevTools
 
 Version Control      Git, GitHub
+
+-----------------------------------------------------------------------------------------------------------------------------
 
 Author
 Siddharth
