@@ -9,6 +9,9 @@ A structured, hands-on repository documenting JavaScript internals, custom polyf
 ![Node.js](https://img.shields.io/badge/Node.js-Runtime-339933?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
 ![Status](https://img.shields.io/badge/Classes_1--4-Completed-success?style=flat-square)
 
+### A Siddharth Production
+
+[Website](https://siddharthproduction.vercel.app/) • [GitHub](https://github.com/siddharth2580) • [Instagram](https://www.instagram.com/thesiddharth.in/) • [Threads](https://www.threads.com/@thesiddharth.in?hl=en)
 </div>
 
 ---
@@ -153,10 +156,3 @@ Version Control      Git, GitHub
 
 Author
 Siddharth
-
-### A Siddharth Production
-
-[Website](https://siddharthproduction.vercel.app/) • [GitHub](https://github.com/siddharth2580) • [Instagram](https://www.instagram.com/thesiddharth.in/) • [Threads](https://www.threads.com/@thesiddharth.in?hl=en)
-
-</div>
-
