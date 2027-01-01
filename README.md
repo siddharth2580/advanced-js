@@ -153,3 +153,10 @@ Version Control      Git, GitHub
 
 Author
 Siddharth
+
+### A Siddharth Production
+
+[Website](https://siddharthproduction.vercel.app/) • [GitHub](https://github.com/siddharth2580) • [Instagram](https://www.instagram.com/thesiddharth.in/) • [Threads](https://www.threads.com/@thesiddharth.in?hl=en)
+
+</div>
+
